@@ -1,0 +1,146 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+    --font-heading: var(--font-display);
+    --font-sans: var(--font-sans);
+    --font-display: var(--font-display);
+    --font-arabic: var(--font-arabic);
+    --color-sidebar-ring: var(--sidebar-ring);
+    --color-sidebar-border: var(--sidebar-border);
+    --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+    --color-sidebar-accent: var(--sidebar-accent);
+    --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+    --color-sidebar-primary: var(--sidebar-primary);
+    --color-sidebar-foreground: var(--sidebar-foreground);
+    --color-sidebar: var(--sidebar);
+    --color-chart-5: var(--chart-5);
+    --color-chart-4: var(--chart-4);
+    --color-chart-3: var(--chart-3);
+    --color-chart-2: var(--chart-2);
+    --color-chart-1: var(--chart-1);
+    --color-ring: var(--ring);
+    --color-input: var(--input);
+    --color-border: var(--border);
+    --color-destructive: var(--destructive);
+    --color-accent-foreground: var(--accent-foreground);
+    --color-accent: var(--accent);
+    --color-muted-foreground: var(--muted-foreground);
+    --color-muted: var(--muted);
+    --color-secondary-foreground: var(--secondary-foreground);
+    --color-secondary: var(--secondary);
+    --color-primary-foreground: var(--primary-foreground);
+    --color-primary: var(--primary);
+    --color-popover-foreground: var(--popover-foreground);
+    --color-popover: var(--popover);
+    --color-card-foreground: var(--card-foreground);
+    --color-card: var(--card);
+    --color-foreground: var(--foreground);
+    --color-background: var(--background);
+    --radius-sm: calc(var(--radius) * 0.6);
+    --radius-md: calc(var(--radius) * 0.8);
+    --radius-lg: var(--radius);
+    --radius-xl: calc(var(--radius) * 1.4);
+    --radius-2xl: calc(var(--radius) * 1.8);
+    --radius-3xl: calc(var(--radius) * 2.2);
+    --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+/* Palmera Cars exact brand palette — no approximations:
+   Forest green #081C17 · Gold #D4AF6A · Ivory #EFE7D3 */
+:root {
+    --background: #081c17;
+    --foreground: #efe7d3;
+    --card: #0b231d;
+    --card-foreground: #efe7d3;
+    --popover: #081c17;
+    --popover-foreground: #efe7d3;
+    --primary: #d4af6a;
+    --primary-foreground: #081c17;
+    --secondary: #0e2b23;
+    --secondary-foreground: #efe7d3;
+    --muted: #0e2b23;
+    --muted-foreground: #efe7d3;
+    --accent: #103027;
+    --accent-foreground: #efe7d3;
+    --destructive: #b44336;
+    --border: #d4af6a;
+    --input: #d4af6a;
+    --ring: #d4af6a;
+    --chart-1: #d4af6a;
+    --chart-2: #0e2b23;
+    --chart-3: #2d5245;
+    --chart-4: #efe7d3;
+    --chart-5: #05120e;
+    --radius: 0.125rem;
+    --sidebar: #081c17;
+    --sidebar-foreground: #efe7d3;
+    --sidebar-primary: #d4af6a;
+    --sidebar-primary-foreground: #081c17;
+    --sidebar-accent: #0e2b23;
+    --sidebar-accent-foreground: #efe7d3;
+    --sidebar-border: #d4af6a;
+    --sidebar-ring: #d4af6a;
+}
+
+.dark {
+    --background: #081c17;
+    --foreground: #efe7d3;
+    --card: #0b231d;
+    --card-foreground: #efe7d3;
+    --popover: #081c17;
+    --popover-foreground: #efe7d3;
+    --primary: #d4af6a;
+    --primary-foreground: #081c17;
+    --secondary: #0e2b23;
+    --secondary-foreground: #efe7d3;
+    --muted: #0e2b23;
+    --muted-foreground: #efe7d3;
+    --accent: #103027;
+    --accent-foreground: #efe7d3;
+    --destructive: #b44336;
+    --border: #d4af6a;
+    --input: #d4af6a;
+    --ring: #d4af6a;
+    --chart-1: #d4af6a;
+    --chart-2: #0e2b23;
+    --chart-3: #2d5245;
+    --chart-4: #efe7d3;
+    --chart-5: #05120e;
+    --sidebar: #081c17;
+    --sidebar-foreground: #efe7d3;
+    --sidebar-primary: #d4af6a;
+    --sidebar-primary-foreground: #081c17;
+    --sidebar-accent: #0e2b23;
+    --sidebar-accent-foreground: #efe7d3;
+    --sidebar-border: #d4af6a;
+    --sidebar-ring: #d4af6a;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-[#081c17] text-[#efe7d3];
+    font-family: var(--font-sans), system-ui, sans-serif;
+  }
+  [dir="rtl"] body,
+  [dir="rtl"] .font-display {
+    font-family: var(--font-arabic), var(--font-sans), system-ui, sans-serif;
+  }
+  html {
+    @apply font-sans;
+    scroll-behavior: smooth;
+  }
+  ::selection {
+    background: #d4af6a;
+    color: #081c17;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+}
